@@ -1,0 +1,27 @@
+## Visual Studio 临时文件、编译结果
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio 用户选项文件
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio 2015/2017 缓存/选项目录
+.vs/
+.vscode/
+
+## 编译生成的程序
+*.exe
+*.dll
+*.pdb
+
+## 其他
+ipch/
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
